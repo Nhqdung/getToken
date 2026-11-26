@@ -1,3 +1,7 @@
+[role="dialog"]:has(.vc-gettoken-about) .vc-plugin-modal-header .vc-settings-modal-links {
+    display: none;
+}
+
 .vc-gettoken-about {
     display: flex;
     flex-wrap: wrap;
@@ -28,7 +32,7 @@
     border-radius: 14px;
     background: var(--brand-500, #5865f2);
     color: #fff;
-    font-size: 18px;
+    font-size: 14px;
     font-weight: 700;
 }
 

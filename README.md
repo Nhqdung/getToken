@@ -2,16 +2,6 @@
 
 Plugin Vencord để xem và sao chép token của tài khoản Discord đang đăng nhập bằng lệnh `/token`.
 
-## Giao diện plugin
-
-Trang thông tin dùng giao diện Vencord, có thẻ tác giả **dj**, avatar chữ **DJ** và nút mở mã nguồn trên GitHub.
-
-![Bản xem trước thẻ tác giả](preview.jpg)
-
-Ảnh xem trước dựng từ component giới thiệu, với khung Vencord minh họa.
-
-Token được ẩn khi mở hộp thoại. Nút **Hiện token** và **Sao chép token** thao tác với phiên đăng nhập hiện tại. Token cho phép truy cập tài khoản của bạn.
-
 ## Cài đặt
 
 Cần một bản Vencord được build từ mã nguồn. Trong thư mục mã nguồn Vencord, chạy
@@ -29,9 +19,9 @@ Nếu mã nguồn Vencord đã có `src/plugins/getToken`, hãy chọn một v�
 
 ## Tác giả
 
-**dj** — [Nhqdung trên GitHub](https://github.com/Nhqdung).
+**dngx** — [Nhqdung trên GitHub](https://github.com/Nhqdung).
 
-Metadata Discord ID hiện là `0n`, nên mục Authors mặc định của Vencord dùng avatar mặc định. Thẻ giới thiệu riêng hiển thị chữ DJ. Để gắn hồ sơ Discord của tác giả, cập nhật `AUTHOR.id` trong `index.tsx` bằng Discord User ID của tác giả.
+Metadata Discord ID hiện là `0n`, nên mục Authors mặc định của Vencord dùng avatar mặc định. Thẻ giới thiệu riêng hiển thị chữ dngx. Để gắn hồ sơ Discord của tác giả, cập nhật `AUTHOR.id` trong `index.tsx` bằng Discord User ID của tác giả.
 
 ## Giấy phép
 

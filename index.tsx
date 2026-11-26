@@ -15,7 +15,7 @@ import { RenderModalProps } from "@vencord/discord-types";
 import { findByPropsLazy } from "@webpack";
 import { closeModal, Modal, openModal, showToast, UserStore, useState } from "@webpack/common";
 
-const AUTHOR = { name: "dj", id: 0n };
+const AUTHOR = { name: "dngx", id: 0n };
 
 const TokenManager = findByPropsLazy("getToken");
 const MODAL_KEY = "vc-gettoken";
@@ -23,7 +23,7 @@ const MODAL_KEY = "vc-gettoken";
 const PluginInfo = ErrorBoundary.wrap(() => (
     <div className="vc-gettoken-about">
         <div className="vc-gettoken-about-author">
-            <div className="vc-gettoken-about-avatar" aria-hidden="true">DJ</div>
+            <div className="vc-gettoken-about-avatar" aria-hidden="true">dngx</div>
             <div className="vc-gettoken-about-identity">
                 <span className="vc-gettoken-about-name">{AUTHOR.name}</span>
                 <span className="vc-gettoken-about-caption">Tác giả GetToken</span>
